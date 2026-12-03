@@ -17,7 +17,7 @@ export default function Home() {
           <Image
             className="hidden dark:block h-35"
             src="/text_logo_dark.svg"
-            alt="ICB Solutions logo"
+            alt="Living Hope Design logo"
             width={250}
             height={20}
           />
