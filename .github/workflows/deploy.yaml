@@ -24,6 +24,9 @@ jobs:
       - name: Add .nojekyll file
         run: touch ./out/.nojekyll
 
+      - name: Add CNAME file
+        run: echo livinghopedesign.com > ./out/CNAME
+
       - name: Deploy to gh-pages branch
         uses: peaceiris/actions-gh-pages@v4
         with:
