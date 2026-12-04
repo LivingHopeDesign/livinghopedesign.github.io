@@ -19,6 +19,14 @@ jobs:
 
       - name: Setup pnpm with runtime
         uses: pnpm/setup@v3.2.0
+        with:
+          install: false
+
+      - name: Setup FontAwesome auth token
+        run: pnpm config set '//npm.fontawesome.com/:_authToken' ${{ secrets.FONT_AWESOME_NPM_TOKEN }}
+
+      - name: Run pnpm install
+        run: pnpm install
 
       - name: Build static site
         run: pnpm build
