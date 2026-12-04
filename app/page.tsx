@@ -8,18 +8,18 @@ export default function Home() {
       <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 sm:items-start">
         <a href="/">
           <Image
-            className="dark:hidden h-35"
-            src="/text_logo.svg"
+            className="dark:hidden w-40"
+            src="/logo.svg"
             alt="Living Hope Design logo"
-            width={250}
-            height={20}
+            width={80}
+            height={80}
           />
           <Image
-            className="hidden dark:block h-35"
-            src="/text_logo_dark.svg"
+            className="hidden dark:block w-40 -ml-1"
+            src="/logo_dark.svg"
             alt="Living Hope Design logo"
-            width={250}
-            height={20}
+            width={80}
+            height={80}
           />
         </a>
         <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
